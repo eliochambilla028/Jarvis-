@@ -36,4 +36,4 @@ class MainActivity : Activity() {
         layout.addView(btnAccesibilidad)
         layout.addView(btnEscuchar)
         setContentView(layout)
-    }
+    }}
