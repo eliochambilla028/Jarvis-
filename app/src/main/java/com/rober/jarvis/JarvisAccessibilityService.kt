@@ -36,4 +36,4 @@ class JarvisAccessibilityService : AccessibilityService() {
         val gesto = GestureDescription.Builder()
             .addStroke(GestureDescription.StrokeDescription(path, 0, 250)).build()
         dispatchGesture(gesto, null, null)
-    }
+    }}
